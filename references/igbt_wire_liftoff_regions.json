@@ -1,0 +1,864 @@
+{
+  "pdf": "../11.5/Physics-Guided_Deep_Learning_for_Online_Bond_Wire_Lift-Off_Monitoring_in_IGBTs_via_Acoustic_Emission.pdf",
+  "sha256": "1a4cdf9135e03b401b86f842fb3b04b2f71628fefda89a2d073c4994ad77d7c5",
+  "regions": [
+    {
+      "kind": "figure",
+      "id": "Fig_01",
+      "page": 2,
+      "rect": [
+        35,
+        63,
+        295,
+        134
+      ],
+      "caption_rect": [
+        35,
+        63,
+        295,
+        159.8
+      ],
+      "caption": "Fig. 1. Micrographs of bond wire failures: (a) bond wire fracture; and (b) bond wire lift-off [4]."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_02",
+      "page": 3,
+      "rect": [
+        35,
+        62,
+        295,
+        134
+      ],
+      "caption_rect": [
+        35,
+        62,
+        295,
+        158.8
+      ],
+      "caption": "Fig. 2. Structure of a wire-bonded IGBT: (a) internal view; and (b) cross section of the package stack."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_03",
+      "page": 5,
+      "rect": [
+        35,
+        62,
+        295,
+        128
+      ],
+      "caption_rect": [
+        35,
+        62,
+        295,
+        161.8
+      ],
+      "caption": "Fig. 3. (a) Overall architecture of the proposed physics-constrained AE-based diagnostic framework; and (b) processing pipeline from AE acquisition to state decision."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_04",
+      "page": 5,
+      "rect": [
+        298,
+        62,
+        559,
+        139
+      ],
+      "caption_rect": [
+        298,
+        62,
+        559,
+        163.8
+      ],
+      "caption": "Fig. 4. Residual block diagrams: (a) standard ResNet; and (b) SE- ResNet with channel recalibration."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_05",
+      "page": 6,
+      "rect": [
+        35,
+        62,
+        295,
+        185
+      ],
+      "caption_rect": [
+        35,
+        62,
+        295,
+        209.8
+      ],
+      "caption": "Fig. 5. Network architectures: (a) baseline ResNet-18; and (b) pro- posed R18-Lite-SE."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_06",
+      "page": 6,
+      "rect": [
+        298,
+        62,
+        559,
+        149
+      ],
+      "caption_rect": [
+        298,
+        62,
+        559,
+        173.8
+      ],
+      "caption": "Fig. 6. Transfer-learning schedule and layer-wise tuning: (a) source domain pretraining; and (b) target-domain ﬁne-tuning."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_07",
+      "page": 6,
+      "rect": [
+        298,
+        188,
+        559,
+        339
+      ],
+      "caption_rect": [
+        298,
+        188,
+        559,
+        372.4
+      ],
+      "caption": "Fig. 7. Experimental system architecture: (a) double-pulse power loop; and (b) overall system block diagram with synchronized AE and electrical measurements."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_08",
+      "page": 7,
+      "rect": [
+        35,
+        235,
+        295,
+        358
+      ],
+      "caption_rect": [
+        35,
+        235,
+        295,
+        373.0
+      ],
+      "caption": "Fig. 8. Photograph of the prototype platform."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_09",
+      "page": 7,
+      "rect": [
+        298,
+        62,
+        559,
+        151
+      ],
+      "caption_rect": [
+        298,
+        62,
+        559,
+        166.8
+      ],
+      "caption": "Fig. 9. Preprocessing pipeline for AE signals."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_10",
+      "page": 8,
+      "rect": [
+        298,
+        62,
+        559,
+        230
+      ],
+      "caption_rect": [
+        298,
+        62,
+        559,
+        262.8
+      ],
+      "caption": "Fig. 10. Evolution of AE features versus turn-OFF current for a healthy IGBT (cut0): (a) energy; (b) peak amplitude; (c) rise time; (d) spectral centroid; (e) rising counts; and (f) duration."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_11",
+      "page": 8,
+      "rect": [
+        298,
+        282,
+        559,
+        518
+      ],
+      "caption_rect": [
+        298,
+        282,
+        559,
+        560.3
+      ],
+      "caption": "Fig. 11. AE Feature evolution with progressive bond wire lift-off at a ﬁxed 60 a turn-OFF current for four devices: (a) energy; (b) peak amplitude; (c) rise time; (d) spectral centroid; (e) rising counts; and (f) duration."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_12",
+      "page": 9,
+      "rect": [
+        35,
+        173,
+        295,
+        255
+      ],
+      "caption_rect": [
+        35,
+        173,
+        295,
+        269.6
+      ],
+      "caption": "Fig. 12. Confusion matrix of R18-Lite-SE on the test set."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_13",
+      "page": 9,
+      "rect": [
+        35,
+        282,
+        295,
+        377
+      ],
+      "caption_rect": [
+        35,
+        282,
+        295,
+        410.2
+      ],
+      "caption": "Fig. 13. Grad-CAM Attention maps overlaid on STFT spectrograms across degradation levels: (a) STFT/FFT examples; (b) healthy; (c) mild; (d) moderate; and (e) severe."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_14",
+      "page": 9,
+      "rect": [
+        298,
+        62,
+        559,
+        198
+      ],
+      "caption_rect": [
+        298,
+        62,
+        559,
+        221.8
+      ],
+      "caption": "Fig. 14. t-SNE visualization of: (a) raw STFT inputs; and (b) deep features from Conv5_x."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_15",
+      "page": 10,
+      "rect": [
+        35,
+        62,
+        295,
+        115
+      ],
+      "caption_rect": [
+        35,
+        62,
+        295,
+        129.8
+      ],
+      "caption": "Fig. 15. AE sensor placement."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_16",
+      "page": 10,
+      "rect": [
+        35,
+        255,
+        295,
+        328
+      ],
+      "caption_rect": [
+        35,
+        255,
+        295,
+        343.0
+      ],
+      "caption": "Fig. 16. X-ray scanning images of eight customized modules (M1–M8)."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_17",
+      "page": 11,
+      "rect": [
+        35,
+        158,
+        295,
+        221
+      ],
+      "caption_rect": [
+        35,
+        158,
+        295,
+        244.9
+      ],
+      "caption": "Fig. 17. H-Bridge validation platform: photograph, circuit topology, and phase-resolved AE waveforms."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_18",
+      "page": 11,
+      "rect": [
+        298,
+        62,
+        559,
+        145
+      ],
+      "caption_rect": [
+        298,
+        62,
+        559,
+        169.7
+      ],
+      "caption": "Fig. 18. Example waveforms showing synchronized VGE, VCE, IC, and AE signal uAE."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_19",
+      "page": 11,
+      "rect": [
+        298,
+        188,
+        559,
+        406
+      ],
+      "caption_rect": [
+        298,
+        188,
+        559,
+        438.5
+      ],
+      "caption": "Fig. 19. Online monitoring performance in the 4-h variable-current test: (a) time series of current;(b) cut state;(c) true labels;(d) predicted labels; and (e) accuracy."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_20",
+      "page": 12,
+      "rect": [
+        35,
+        62,
+        295,
+        155
+      ],
+      "caption_rect": [
+        35,
+        62,
+        295,
+        178.9
+      ],
+      "caption": "Fig. 20. Segmented confusion matrices: (a) high currents (≥90 a); and (b) low currents (< 90 a)."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_21",
+      "page": 12,
+      "rect": [
+        35,
+        194,
+        295,
+        295
+      ],
+      "caption_rect": [
+        35,
+        194,
+        295,
+        309.3
+      ],
+      "caption": "Fig. 21. Per-current-level accuracy from 10 to 190 A."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_22",
+      "page": 12,
+      "rect": [
+        35,
+        330,
+        295,
+        389
+      ],
+      "caption_rect": [
+        35,
+        330,
+        295,
+        413.0
+      ],
+      "caption": "Fig. 22. Water-cooled power cycling platform: photograph, switching waveforms, and circuit topology."
+    },
+    {
+      "kind": "figure",
+      "id": "Fig_23",
+      "page": 12,
+      "rect": [
+        298,
+        174,
+        559,
+        295
+      ],
+      "caption_rect": [
+        298,
+        174,
+        559,
+        318.2
+      ],
+      "caption": "Fig. 23. Natural degradation power cycling results: (a) junction temper- ature evolution; and (b) classiﬁed degradation state."
+    },
+    {
+      "kind": "table",
+      "id": "Table_01_I",
+      "page": 6,
+      "rect": [
+        35,
+        228,
+        295,
+        355
+      ],
+      "caption": "TABLE I PARAMETER COMPARISON AND COMPUTATIONAL COMPLEXITY (F: FEATURE MAPS; P: PARAMETERS)"
+    },
+    {
+      "kind": "table",
+      "id": "Table_02_II",
+      "page": 7,
+      "rect": [
+        35,
+        64,
+        295,
+        224
+      ],
+      "caption": "TABLE II INSTRUMENTS AND MODELS OF THE EXPERIMENTAL PLATFORM"
+    },
+    {
+      "kind": "table",
+      "id": "Table_03_III",
+      "page": 7,
+      "rect": [
+        35,
+        394,
+        295,
+        482
+      ],
+      "caption": "TABLE III MAPPING FROM CUT STATES TO CLASS LABELS"
+    },
+    {
+      "kind": "table",
+      "id": "Table_04_IV",
+      "page": 9,
+      "rect": [
+        35,
+        64,
+        295,
+        163
+      ],
+      "caption": "TABLE IV FOUR-CLASS PERFORMANCE ON THE TEST SET"
+    },
+    {
+      "kind": "table",
+      "id": "Table_05_V",
+      "page": 9,
+      "rect": [
+        298,
+        244,
+        559,
+        340
+      ],
+      "caption": "TABLE V CLASSIFICATION PERFORMANCE ACROSS SNR LEVELS"
+    },
+    {
+      "kind": "table",
+      "id": "Table_06_VI",
+      "page": 9,
+      "rect": [
+        298,
+        364,
+        559,
+        472
+      ],
+      "caption": "TABLE VI NOISE ROBUSTNESS ABLATION STUDY (10 DB SNR)"
+    },
+    {
+      "kind": "table",
+      "id": "Table_07_VII",
+      "page": 10,
+      "rect": [
+        35,
+        150,
+        295,
+        239
+      ],
+      "caption": "TABLE VII CLASSIFICATION PERFORMANCE AT DIFFERENT SENSOR POSITIONS"
+    },
+    {
+      "kind": "table",
+      "id": "Table_08_VIII",
+      "page": 10,
+      "rect": [
+        298,
+        64,
+        559,
+        162
+      ],
+      "caption": "TABLE VIII CLASSIFICATION PERFORMANCE UNDER COMPOUND DEGRADATION"
+    },
+    {
+      "kind": "table",
+      "id": "Table_09_IX",
+      "page": 10,
+      "rect": [
+        298,
+        183,
+        559,
+        256
+      ],
+      "caption": "TABLE IX CROSS-PACKAGE TRANSFER PERFORMANCE"
+    },
+    {
+      "kind": "table",
+      "id": "Table_10_X",
+      "page": 11,
+      "rect": [
+        35,
+        64,
+        295,
+        140
+      ],
+      "caption": "TABLE X CLASSIFICATION PERFORMANCE UNDER TEMPERATURE VARIATION"
+    },
+    {
+      "kind": "table",
+      "id": "Table_11_XI",
+      "page": 11,
+      "rect": [
+        35,
+        264,
+        295,
+        344
+      ],
+      "caption": "TABLE XI FAULT CLASSIFICATION AND LOCALIZATION UNDER H-BRIDGE DRIVE"
+    },
+    {
+      "kind": "table",
+      "id": "Table_12_XII",
+      "page": 12,
+      "rect": [
+        298,
+        64,
+        559,
+        151
+      ],
+      "caption": "TABLE XII TRAINING STRATEGY COMPARISON ON WATER-COOLED POWER CYCLING TEST SET"
+    },
+    {
+      "kind": "table",
+      "id": "Table_13_XIII",
+      "page": 13,
+      "rect": [
+        35,
+        64,
+        295,
+        154
+      ],
+      "caption": "TABLE XIII DETECTION SENSITIVITY COMPARISON OF MONITORING METHODS"
+    },
+    {
+      "kind": "table",
+      "id": "Table_14_XIV",
+      "page": 13,
+      "rect": [
+        35,
+        167,
+        295,
+        261
+      ],
+      "caption": "TABLE XIV REAL-TIME PERFORMANCE AND RESOURCE UTILIZATION"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_01",
+      "page": 3,
+      "rect": [
+        60,
+        471,
+        292,
+        489
+      ],
+      "caption": "Equation (1)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_02",
+      "page": 3,
+      "rect": [
+        45,
+        529,
+        292,
+        548
+      ],
+      "caption": "Equation (2)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_03",
+      "page": 3,
+      "rect": [
+        303,
+        115,
+        555,
+        145
+      ],
+      "caption": "Equation (3)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_04",
+      "page": 3,
+      "rect": [
+        355,
+        256,
+        555,
+        300
+      ],
+      "caption": "Equation (4)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_05",
+      "page": 3,
+      "rect": [
+        340,
+        668,
+        555,
+        698
+      ],
+      "caption": "Equation (5)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_06",
+      "page": 4,
+      "rect": [
+        122,
+        293,
+        297,
+        323
+      ],
+      "caption": "Equation (6)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_07",
+      "page": 4,
+      "rect": [
+        65,
+        511,
+        297,
+        557
+      ],
+      "caption": "Equation (7)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_08",
+      "page": 4,
+      "rect": [
+        87,
+        639.5,
+        297,
+        669
+      ],
+      "caption": "Equation (8)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_09",
+      "page": 4,
+      "rect": [
+        86,
+        669,
+        297,
+        697
+      ],
+      "caption": "Equation (9)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_10",
+      "page": 5,
+      "rect": [
+        35,
+        450,
+        292,
+        498
+      ],
+      "caption": "Equation (10)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_11",
+      "page": 5,
+      "rect": [
+        98,
+        665,
+        292,
+        695
+      ],
+      "caption": "Equation (11)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_12",
+      "page": 5,
+      "rect": [
+        345,
+        224,
+        555,
+        255
+      ],
+      "caption": "Equation (12)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_13",
+      "page": 5,
+      "rect": [
+        366,
+        287,
+        555,
+        318
+      ],
+      "caption": "Equation (13)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_14",
+      "page": 5,
+      "rect": [
+        363,
+        603,
+        555,
+        622
+      ],
+      "caption": "Equation (14)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_15",
+      "page": 7,
+      "rect": [
+        115,
+        613,
+        292,
+        644
+      ],
+      "caption": "Equation (15)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_16",
+      "page": 7,
+      "rect": [
+        55,
+        675,
+        292,
+        705
+      ],
+      "caption": "Equation (16)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_17",
+      "page": 7,
+      "rect": [
+        300,
+        214,
+        555,
+        242
+      ],
+      "caption": "Equation (17)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_18",
+      "page": 7,
+      "rect": [
+        387,
+        261,
+        555,
+        279
+      ],
+      "caption": "Equation (18)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_19",
+      "page": 7,
+      "rect": [
+        340,
+        652,
+        555,
+        670
+      ],
+      "caption": "Equation (19)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_20",
+      "page": 7,
+      "rect": [
+        394,
+        702,
+        555,
+        720
+      ],
+      "caption": "Equation (20)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_21",
+      "page": 8,
+      "rect": [
+        43,
+        305,
+        297,
+        350
+      ],
+      "caption": "Equation (21)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_22",
+      "page": 8,
+      "rect": [
+        86,
+        411,
+        297,
+        446
+      ],
+      "caption": "Equation (22)"
+    },
+    {
+      "kind": "equation",
+      "id": "Eq_unnumbered_01",
+      "page": 4,
+      "rect": [
+        370,
+        136,
+        491,
+        165
+      ],
+      "caption": "Unnumbered displayed equation: thermoelastic frequency estimate"
+    }
+  ]
+}
